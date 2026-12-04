@@ -36,7 +36,8 @@ The application includes user registration, login, session management, a protect
 
 ## Architecture Diagram.
 
-<img width="1536" height="1024" alt="Flask and MySQL AWS Deployment Architecture" src="https://github.com/user-attachments/assets/a548de43-1f7d-4943-9558-8a021d1f4d8a" />
+<img width="1536" height="1024" alt="Flask and MySQL AWS Deployment Architecture" src="https://github.com/user-attachments/assets/62eb79bf-43d8-4111-baaf-03871d76c871" />
+
 
 
 ## Technologies Used
@@ -290,25 +291,29 @@ The following application flow was tested successfully.
 
 ### 1. Application Home Page
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-01 181229" src="https://github.com/user-attachments/assets/cb45a0c8-5b88-4daa-9619-c3b946f96244" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-01 181229" src="https://github.com/user-attachments/assets/191bbcf1-0e91-4ede-8957-2959ed7e9e50" />
+
 
 
 
 ### 2. Create Account
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-01 181546" src="https://github.com/user-attachments/assets/1f1c687f-41af-4394-9567-6629c6c1bb76" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-01 181546" src="https://github.com/user-attachments/assets/ad6c8792-d791-426b-81b7-de2608b2b814" />
+
 
 
 
 ### 3. User login
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-01 181538" src="https://github.com/user-attachments/assets/798ab52f-c151-4d27-b26a-49547c238b6e" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-01 181538" src="https://github.com/user-attachments/assets/89d1a138-291b-42eb-b090-8d16e0dec27d" />
+
 
 
 
 ### 4. User Dashboard
 
-<img width="1917" height="1075" alt="Screenshot 2026-12-01 181448" src="https://github.com/user-attachments/assets/ac0a3583-3df5-4106-85d8-c82bfa8da010" />
+<img width="1917" height="1075" alt="Screenshot 2026-12-01 181448" src="https://github.com/user-attachments/assets/24604e73-7ec9-4327-95cb-17c80b87d564" />
+
 
 
 
